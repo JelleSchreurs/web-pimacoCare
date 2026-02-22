@@ -1,0 +1,92 @@
+{
+    "site_info": {
+        "title": "Pimaco Care",
+        "description": "Look Good - Feel Good",
+        "author": "Antigravity",
+        "theme_color": "#ffffff"
+    },
+    "navigation": [
+        {
+            "label": "Home",
+            "url": "#home"
+        },
+        {
+            "label": "Hair",
+            "url": "#hair"
+        },
+        {
+            "label": "Beauty",
+            "url": "#beauty"
+        },
+        {
+            "label": "HealthCare",
+            "url": "#healthcare"
+        },
+        {
+            "label": "Prijzen",
+            "url": "#prijzen"
+        },
+        {
+            "label": "Contact",
+            "url": "#contact"
+        }
+    ],
+    "hero": {
+        "title": "Look Good, Feel Good",
+        "subtitle": "Kapper, Beauty & Healthcare in Hasselt. Ervaar professionele zorg in een moderne, rustgevende omgeving.",
+        "cta_text": "Maak een afspraak",
+        "cta_url": "#contact"
+    },
+    "features": [
+        {
+            "icon": "✂️",
+            "title": "Hair (Kapper)",
+            "text": "Professionele haarverzorging en styling voor een look die bij je past."
+        },
+        {
+            "icon": "💅",
+            "title": "Beauty (Nails)",
+            "text": "Verzorgde nagels en beautybehandelingen voor een stralende verschijning."
+        },
+        {
+            "icon": "🏥",
+            "title": "HealthCare (Pedicure)",
+            "text": "Gespecialiseerde voetzorg en medische pedicure voor uw welzijn."
+        }
+    ],
+    "contact_info": {
+        "address": "Zavelvennestraat 18, 3500 Hasselt",
+        "phone": "0486 81 68 31",
+        "hours": [
+            {
+                "day": "Maandag",
+                "time": "Gesloten"
+            },
+            {
+                "day": "Dinsdag - Vrijdag",
+                "time": "08:00 - 19:00"
+            },
+            {
+                "day": "Zaterdag",
+                "time": "08:00 - 17:00"
+            },
+            {
+                "day": "Zondag",
+                "time": "Gesloten"
+            }
+        ]
+    },
+    "footer": {
+        "copyright": "© 2026 Pimaco Care. Alle rechten voorbehouden.",
+        "links": [
+            {
+                "label": "Privacy Policy",
+                "url": "#"
+            },
+            {
+                "label": "Volg ons",
+                "url": "#"
+            }
+        ]
+    }
+}
